@@ -3862,7 +3862,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@changesets/parse", "npm:0.4.0"],\
           ["@changesets/types", "npm:6.0.0"],\
-          ["js-yaml", "npm:3.14.0"]\
+          ["js-yaml", "npm:3.14.2"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5709,7 +5709,7 @@ const RAW_RUNTIME_STATE =
           ["camelcase", "npm:5.3.1"],\
           ["find-up", "npm:4.1.0"],\
           ["get-package-type", "npm:0.1.0"],\
-          ["js-yaml", "npm:3.14.0"],\
+          ["js-yaml", "npm:3.14.2"],\
           ["resolve-from", "npm:5.0.0"]\
         ],\
         "linkType": "HARD"\
@@ -11599,7 +11599,7 @@ const RAW_RUNTIME_STATE =
           ["cosmiconfig", "npm:5.2.1"],\
           ["import-fresh", "npm:2.0.0"],\
           ["is-directory", "npm:0.3.1"],\
-          ["js-yaml", "npm:3.14.0"],\
+          ["js-yaml", "npm:3.14.2"],\
           ["parse-json", "npm:4.0.0"]\
         ],\
         "linkType": "HARD"\
@@ -13393,7 +13393,7 @@ const RAW_RUNTIME_STATE =
           ["imurmurhash", "npm:0.1.4"],\
           ["inquirer", "npm:7.3.3"],\
           ["is-glob", "npm:4.0.1"],\
-          ["js-yaml", "npm:3.14.0"],\
+          ["js-yaml", "npm:3.14.2"],\
           ["json-stable-stringify-without-jsonify", "npm:1.0.1"],\
           ["levn", "npm:0.3.0"],\
           ["lodash", "npm:4.17.21"],\
@@ -17531,10 +17531,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["js-yaml", [\
-      ["npm:3.14.0", {\
-        "packageLocation": "./.yarn/cache/js-yaml-npm-3.14.0-7ecf74b3d2-88c96664ed.zip/node_modules/js-yaml/",\
+      ["npm:3.14.2", {\
+        "packageLocation": "./.yarn/cache/js-yaml-npm-3.14.2-debd9d20c3-172e0b6007.zip/node_modules/js-yaml/",\
         "packageDependencies": [\
-          ["js-yaml", "npm:3.14.0"],\
+          ["js-yaml", "npm:3.14.2"],\
           ["argparse", "npm:1.0.10"],\
           ["esprima", "npm:4.0.1"]\
         ],\
@@ -17828,7 +17828,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["load-yaml-file", "npm:0.2.0"],\
           ["graceful-fs", "npm:4.2.4"],\
-          ["js-yaml", "npm:3.14.0"],\
+          ["js-yaml", "npm:3.14.2"],\
           ["pify", "npm:4.0.1"],\
           ["strip-bom", "npm:3.0.0"]\
         ],\
@@ -21712,7 +21712,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["read-yaml-file", "npm:1.1.0"],\
           ["graceful-fs", "npm:4.2.4"],\
-          ["js-yaml", "npm:3.14.0"],\
+          ["js-yaml", "npm:3.14.2"],\
           ["pify", "npm:4.0.1"],\
           ["strip-bom", "npm:3.0.0"]\
         ],\
