@@ -14523,7 +14523,7 @@ const RAW_RUNTIME_STATE =
           ["d3-zoom", "npm:3.0.0"],\
           ["index-array-by", "npm:1.3.3"],\
           ["kapsule", "npm:1.14.5"],\
-          ["lodash-es", "npm:4.17.21"]\
+          ["lodash-es", "npm:4.17.23"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -17679,7 +17679,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/kapsule-npm-1.14.5-5cd58f7750-06f4e9fdef.zip/node_modules/kapsule/",\
         "packageDependencies": [\
           ["kapsule", "npm:1.14.5"],\
-          ["lodash-es", "npm:4.17.21"]\
+          ["lodash-es", "npm:4.17.23"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -17901,10 +17901,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["lodash-es", [\
-      ["npm:4.17.21", {\
-        "packageLocation": "./.yarn/cache/lodash-es-npm-4.17.21-b45832dfce-03f39878ea.zip/node_modules/lodash-es/",\
+      ["npm:4.17.23", {\
+        "packageLocation": "./.yarn/cache/lodash-es-npm-4.17.23-b4279789e6-1feae200df.zip/node_modules/lodash-es/",\
         "packageDependencies": [\
-          ["lodash-es", "npm:4.17.21"]\
+          ["lodash-es", "npm:4.17.23"]\
         ],\
         "linkType": "HARD"\
       }]\
