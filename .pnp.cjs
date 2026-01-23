@@ -6172,7 +6172,7 @@ const RAW_RUNTIME_STATE =
           ["fork-ts-checker-webpack-plugin", "virtual:4839a837894bedf62ab7b96f182ef5b11d7ce17d201aae9f815b0d20d554284013690f5e1b24f3dccb9e51bb150c98ce2beaa81bae8ab653e53aa7e3f0674b4d#npm:9.0.2"],\
           ["jaguar", "npm:6.0.1"],\
           ["jest", "virtual:b541d4086270d3e1a0130461a9df17d19d03caf80e62c2aeb8a162b8a681d85be280e1848ac15e4126ba597aacba21e83a9d72c07adc84d8b943c1556eb7bbe5#npm:29.7.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["nodemon", "npm:3.1.0"],\
           ["open-cli", "npm:8.0.0"],\
           ["pnp-webpack-plugin", "npm:1.7.0"],\
@@ -6215,7 +6215,7 @@ const RAW_RUNTIME_STATE =
           ["core-js", "npm:3.36.1"],\
           ["jaguar", "npm:6.0.1"],\
           ["jest", "virtual:b541d4086270d3e1a0130461a9df17d19d03caf80e62c2aeb8a162b8a681d85be280e1848ac15e4126ba597aacba21e83a9d72c07adc84d8b943c1556eb7bbe5#npm:29.7.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["prettier", "npm:3.2.5"],\
           ["prettier-plugin-package", "virtual:b541d4086270d3e1a0130461a9df17d19d03caf80e62c2aeb8a162b8a681d85be280e1848ac15e4126ba597aacba21e83a9d72c07adc84d8b943c1556eb7bbe5#npm:1.4.0"],\
           ["regenerator-runtime", "npm:0.14.1"],\
@@ -6313,7 +6313,7 @@ const RAW_RUNTIME_STATE =
           ["html-webpack-plugin", "virtual:2fefcaa16f2e6bca879db0bb4b66cf8471808a1e95d8f596768f77a28ea9f4f6cb5ac816066f351da3edc3ba42e3c25a2148924ac3dfcc2d275cf1765bec6e85#npm:5.6.0"],\
           ["jaguar", "npm:6.0.1"],\
           ["jest", "virtual:b541d4086270d3e1a0130461a9df17d19d03caf80e62c2aeb8a162b8a681d85be280e1848ac15e4126ba597aacba21e83a9d72c07adc84d8b943c1556eb7bbe5#npm:29.7.0"],\
-          ["lodash", "npm:4.17.21"],\
+          ["lodash", "npm:4.17.23"],\
           ["mini-css-extract-plugin", "virtual:2fefcaa16f2e6bca879db0bb4b66cf8471808a1e95d8f596768f77a28ea9f4f6cb5ac816066f351da3edc3ba42e3c25a2148924ac3dfcc2d275cf1765bec6e85#npm:2.8.1"],\
           ["nodemon", "npm:3.1.0"],\
           ["open-cli", "npm:8.0.0"],\
@@ -17896,6 +17896,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/lodash-npm-4.17.21-6382451519-c08619c038.zip/node_modules/lodash/",\
         "packageDependencies": [\
           ["lodash", "npm:4.17.21"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:4.17.23", {\
+        "packageLocation": "./.yarn/cache/lodash-npm-4.17.23-50bdb1c01a-82504c8825.zip/node_modules/lodash/",\
+        "packageDependencies": [\
+          ["lodash", "npm:4.17.23"]\
         ],\
         "linkType": "HARD"\
       }]\

@@ -42,7 +42,7 @@
     "@lerepo/web-app": "workspace:^0.2.3",
     "clipanion": "^3.2.1",
     "execa": "^8.0.1",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "regenerator-runtime": "^0.14.1",
     "typanion": "^3.14.0"
   },
